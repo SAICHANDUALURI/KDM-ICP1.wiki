@@ -1,4 +1,7 @@
-         In this assignment I have learned how to work on Github and Google colabaratory.By doing this assignment I got almost knowledge about doing multiple tasks on data and analyzing the data.I also learned how to connect google drive and saving tyhe code into github repository which we had created.Here I had done some tasks.
+         In this assignment I have learned how to work on Github and Google colabaratory.
+By doing this assignment I got almost knowledge about doing multiple tasks on data and analyzing the data.
+I also learned how to connect google drive and saving tyhe code into github repository which we had created.
+Here I had done some tasks.
 
 Task 1:-Converts all upper case letters to lower case letters
 Task 2:-Checks If there is any Decimal characters in the text
